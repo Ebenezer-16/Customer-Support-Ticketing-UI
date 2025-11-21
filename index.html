@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Support Ticketing UI</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  </head>
+  <body>
+    <div
+      class="customer-dashboard"
+      aria-modal="true"
+      aria-labelledby="customer-dashboard">
+      <div class="left-dashboard" aria-label="Side bar">
+        <div class="logo-container">
+          <div class="logo">
+            <img src="./Images/Logo2.png" alt="Company Logo" />
+          </div>
+        </div>
+        <div class="selected-icon">
+          <i class="fa-solid fa-gauge-high"></i>
+          <p>DASHBOARD</p>
+        </div>
+        <div class="other-icons">
+          <div class="icon-text">
+            <i class="fa-solid fa-user"></i>
+            <p>TICKETS</p>
+          </div>
+          <div class="icon-text">
+            <i class="fa-solid fa-pen-to-square"></i>
+            <p>SOCIALS</p>
+          </div>
+          <div class="icon-text">
+            <i class="fa-solid fa-user"></i>
+            <p>SOLUTIONS</p>
+          </div>
+          <div class="icon-text">
+            <i class="fa-solid fa-comments"></i>
+            <p>FORUMS</p>
+          </div>
+          <div class="icon-text">
+            <i class="fa-solid fa-people-arrows"></i>
+            <p>CUSTOMERS</p>
+          </div>
+          <div class="icon-text">
+            <i class="fa-solid fa-book"></i>
+            <p>REPORTS</p>
+          </div>
+          <div class="icon-text">
+            <i class="fa-solid fa-toolbox"></i>
+            <p>ADMIN</p>
+          </div>
+        </div>
+      </div>
+      <div class="right-dashboard">
+        <header class="header" aria-label="Page header">
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>Search</p>
+          </div>
+          <div class="button-profile-exit">
+            <button class="new-ticket">
+              <i class="fa-solid fa-plus"></i>
+              <p>New Ticket</p>
+            </button>
+            <p class="profile-name">John Doe</p>
+            <div class="profile">
+              <img src="./Images/profile pic.jpg" alt="pofile picture" />
+            </div>
+            <div class="exit">
+              <i class="fa-solid fa-bell"></i
+              ><i class="fa-solid fa-right-from-bracket"></i>
+            </div>
+          </div>
+        </header>
+        <section class="section-one">
+          <p class="underline">DASHBOARD 1</p>
+          <p>DASHBOARD 2</p>
+          <p>DASHBOARD 3</p>
+        </section>
+        <section class="section-two">
+          <p class="summary">TICKET SUMMARY</p>
+          <div class="overdue-cards">
+            <div class="overdue-card">
+              <p class="detail">Overdue</p>
+              <p class="number">0</p>
+            </div>
+            <div class="overdue-card">
+              <p class="detail">Open</p>
+              <p class="number">12</p>
+            </div>
+            <div class="overdue-card">
+              <p class="detail">On Hold</p>
+              <p class="number">23</p>
+            </div>
+            <div class="overdue-card">
+              <p class="detail">Due Today</p>
+              <p class="number">5</p>
+            </div>
+            <div class="overdue-card">
+              <p class="detail">Unassigned</p>
+              <p class="number">8</p>
+            </div>
+          </div>
+          <div class="recent">
+            <p class="recent-activity">RECENT ACTIVITY</p>
+            <p class="to-do">To-Dos</p>
+          </div>
+          <div class="info-form">
+            <div class="info-section">
+              <div class="info-wrap">
+                <div class="info-icon">
+                  <img src="./Images/profile pic.jpg" alt="profile icon" />
+                </div>
+                <div class="info-details">
+                  <p>
+                    <span>Richard Doe</span> submitted a new ticket
+                    <span
+                      >Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                      Iure, beatae.</span
+                    >
+                  </p>
+                  <p>6 Hours Ago</p>
+                </div>
+              </div>
+              <div class="info-wrap">
+                <div class="info-icon">
+                  <img src="./Images/profile pic.jpg" alt="profile icon" />
+                </div>
+                <div class="info-details">
+                  <p>
+                    <span>Penny Doe</span> submitted a new ticket
+                    <span
+                      >Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                      Nulla, animi.</span
+                    >
+                  </p>
+                  <p>8 Hours Ago</p>
+                </div>
+              </div>
+              <div class="info-wrap">
+                <div class="info-icon">
+                  <img src="./Images/profile pic.jpg" alt="profile icon" />
+                </div>
+                <div class="info-details">
+                  <p>
+                    <span>Yak Roe</span> submitted a new ticket
+                    <span
+                      >Lorem ipsum, dolor sit amet consectetur adipisicing
+                      elit.</span
+                    >
+                  </p>
+                  <p>1 Day Ago</p>
+                </div>
+              </div>
+              <div class="info-wrap">
+                <div class="info-icon">
+                  <img src="./Images/profile pic.jpg" alt="profile icon" />
+                </div>
+                <div class="info-details">
+                  <p>
+                    <span>Piper Loe</span> submitted a new ticket
+                    <span
+                      >Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </span>
+                  </p>
+                  <p>3 Days Ago</p>
+                </div>
+              </div>
+            </div>
+            <form action="#" class="form-section" aria-label="form section">
+              <div class="form-options">
+                <div class="input-info">
+                  <input type="checkbox" name="lorem1" id="lorem1" />
+                  <label for="lorem1">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Dignissimos deserunt laborum, obcaecati illum id
+                    debitis?</label
+                  >
+                </div>
+                <div class="input-info">
+                  <input type="checkbox" name="lorem2" id="lorem2" />
+                  <label for="lorem2">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                    Incidunt nostrum est sunt?</label
+                  >
+                </div>
+                <div class="input-info">
+                  <input type="checkbox" name="lorem3" id="lorem3" />
+                  <label for="lorem3">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                    Deserunt itaque id nobis repellendus blanditiis cupiditate
+                    magni.</label
+                  >
+                </div>
+              </div>
+              <input type="text" placeholder="Add to do" class="text-input" />
+            </form>
+          </div>
+        </section>
+        <footer class="footer">
+          <p>Copyright © 2021 Lorem Technologies HSL.</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
